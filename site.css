@@ -1,0 +1,32 @@
+:root {
+  color-scheme: dark;
+  background: #111c25;
+  color: #e8edf1;
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+body { margin: 0; }
+
+main {
+  max-width: 42rem;
+  margin: auto;
+  padding: clamp(1.25rem, 6vw, 4.5rem) 1.25rem 3rem;
+}
+
+header {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #536471;
+}
+
+.game, .date { color: #b9c9d4; }
+.game { margin: 0; }
+
+h1, h2 { line-height: 1.15; }
+h1 { margin: .25rem 0 1rem; font-size: clamp(2rem, 6vw, 3.5rem); }
+h2 { margin: 2rem 0 .65rem; font-size: 1.25rem; }
+p { margin: .65rem 0 0; }
+
+nav { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
+a { color: #ffcd8c; text-underline-offset: .2em; }
+a[aria-current] { color: #e8edf1; font-weight: 650; }
+a:focus-visible { outline: 2px solid #ffcd8c; outline-offset: 4px; }
